@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>转正工作总结</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0A0E19; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  .slide { display: none; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; background: #FFFFFF; }
+  .slide.on { display: block; animation: fade .35s ease; }
+  @keyframes fade { from { opacity: 0; } }
+  svg { display: block; width: 100%; height: 100%;
+        font-family: "Cera Pro", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        -webkit-font-smoothing: antialiased; }
+  .flow { stroke-dasharray: 4 12; animation: flow 1.8s linear infinite; }
+  .flow-main { stroke-dasharray: 18 14; animation: flow 1.2s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -32; } }
+  .halo { animation: breathe 3.2s ease-in-out infinite; }
+  .h0 { transform-origin: 1290px 450px; }
+  .h1 { transform-origin: 1160px 460px; }
+  @keyframes breathe { 50% { transform: scale(1.08); opacity: .5; } }
+  .nav { position: fixed; right: 20px; bottom: 16px; display: flex; align-items: center; gap: 6px;
+         font: 600 13px "Cera Pro", "PingFang SC", sans-serif; color: #A9ABAE; opacity: .35; transition: opacity .2s; }
+  .nav:hover { opacity: 1; }
+  .nav button { width: 30px; height: 30px; border: 1px solid #2C3039; border-radius: 6px; background: #141824;
+                 color: #FFFFFF; cursor: pointer; font-size: 14px; }
+  .nav span { min-width: 44px; text-align: center; }
+  @media (prefers-reduced-motion: reduce) { .flow, .flow-main, .halo, .slide.on { animation: none; } }
+  @media print {
+    @page { size: 1600px 900px; margin: 0; }
+    html, body { height: auto; overflow: visible; background: #FFFFFF; display: block; }
+    .slide { display: block !important; width: 1600px; height: 900px; break-after: page; animation: none; }
+    .nav { display: none; }
+  }
+
+  .note { display: none; }
+  .notepanel { position: fixed; left: 50%; bottom: 60px; transform: translateX(-50%); width: min(920px, 92vw);
+               max-height: 40vh; overflow: auto; box-sizing: border-box; padding: 16px 22px; border-radius: 12px;
+               background: rgba(20, 24, 36, .95); border: 1px solid #2C3039; color: #E6E7E8;
+               font: 15px/1.8 "Cera Pro", "PingFang SC", sans-serif; display: none; }
+  .notepanel b { color: #00F0C4; font-weight: 700; }
+  body.notes .notepanel { display: block; }
+  .nav .txt { width: auto; padding: 0 10px; font-size: 13px; }
+  @media print { .notepanel { display: none !important; } }
+</style>
+</head>
+<body>
+<section class="slide" data-i="0">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="s0-hero" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E5F8F8"/>
+      <stop offset=".6" stop-color="#E5F8F8" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="s0-glow" cx="1290" cy="450" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5F8F8"/>
+      <stop offset="1" stop-color="#E5F8F8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s0-core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1CCACA"/>
+      <stop offset="1" stop-color="#009C9C"/>
+    </linearGradient>
+    <linearGradient id="s0-out" x1="1330" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00B8B8"/>
+      <stop offset="1" stop-color="#00B8B8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="s0-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#CFEDED"/>
+    </pattern>
+  </defs>
+
+  <!-- 底 -->
+  <rect width="1600" height="900" fill="url(#s0-hero)"/>
+  <rect x="780" y="0" width="820" height="900" fill="url(#s0-dots)" opacity=".6"/>
+  <circle cx="1290" cy="450" r="420" fill="url(#s0-glow)"/>
+
+  <!-- ===== 左：标题 ===== -->
+  <rect x="120" y="262" width="132" height="40" rx="6" fill="#E5F8F8"/>
+  <text x="186" y="289" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">转正述职</text>
+
+  <text x="114" y="420" font-size="100" font-weight="700" fill="#0A0E19" letter-spacing="2">转正工作总结</text>
+  <text x="120" y="490" font-size="32" fill="#6C6E75">试用期 AI 提效工作汇报</text>
+
+  <g transform="translate(120 590)" font-size="24">
+    <text y="0" font-weight="700" fill="#0A0E19">xxx</text>
+    <line x1="74" y1="-20" x2="74" y2="4" stroke="#DDDDDF" stroke-width="1.5"/>
+    <text x="96" y="0" fill="#6C6E75">产品运营部 设计师</text>
+    <line x1="324" y1="-20" x2="324" y2="4" stroke="#DDDDDF" stroke-width="1.5"/>
+    <text x="346" y="0" fill="#6C6E75">2026.12</text>
+  </g>
+
+  <!-- ===== 右主图：四条线汇成一条 ===== -->
+  <g fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" class="flow">
+    <path d="M990,240 C1130,240 1140,450 1250,450"/>
+    <path d="M990,380 C1120,380 1150,450 1250,450"/>
+    <path d="M990,520 C1120,520 1150,450 1250,450"/>
+    <path d="M990,660 C1130,660 1140,450 1250,450"/>
+  </g>
+  <line x1="1330" y1="450" x2="1600" y2="450" stroke="url(#s0-out)" stroke-width="8" stroke-linecap="round" class="flow-main"/>
+
+  <g font-size="24" font-weight="700" fill="#0A0E19">
+    <g transform="translate(830 214)">
+      <rect width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="30" cy="26" r="6" fill="#00B8B8"/><text x="50" y="34">设计</text>
+    </g>
+    <g transform="translate(830 354)">
+      <rect width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="30" cy="26" r="6" fill="#00B8B8"/><text x="50" y="34">产品</text>
+    </g>
+    <g transform="translate(830 494)">
+      <rect width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="30" cy="26" r="6" fill="#00B8B8"/><text x="50" y="34">运营</text>
+    </g>
+    <g transform="translate(830 634)">
+      <rect width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="30" cy="26" r="6" fill="#00B8B8"/><text x="50" y="34">算法</text>
+    </g>
+  </g>
+
+  <!-- 汇合点 -->
+  <circle class="halo h0" cx="1290" cy="450" r="62" fill="#00B8B8" fill-opacity=".12"/>
+  <circle cx="1290" cy="450" r="52" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/>
+  <circle cx="1290" cy="450" r="42" fill="url(#s0-core)"/>
+  <text x="1290" y="460" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI</text>
+
+</svg>
+<div class="note"><b>本页目的</b>：报出姓名、部门、岗位与汇报主题；<br><b>讲法</b>：直接进入下一页，不展开背景；<br><b>时长</b>：10 秒。</div>
+</section>
+<section class="slide" data-i="1">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="s1-hero" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E5F8F8"/>
+      <stop offset=".55" stop-color="#E5F8F8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="s1-glow" cx="1160" cy="460" r="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5F8F8"/>
+      <stop offset="1" stop-color="#E5F8F8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s1-core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1CCACA"/>
+      <stop offset="1" stop-color="#009C9C"/>
+    </linearGradient>
+    <pattern id="s1-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#CFEDED"/>
+    </pattern>
+  </defs>
+
+  <!-- 底 -->
+  <rect width="1600" height="420" fill="url(#s1-hero)"/>
+  <rect x="740" y="0" width="860" height="900" fill="url(#s1-dots)" opacity=".6"/>
+  <circle cx="1160" cy="460" r="440" fill="url(#s1-glow)"/>
+
+  <!-- ===== 左：我是谁 ===== -->
+  <rect x="120" y="96" width="148" height="40" rx="6" fill="#E5F8F8"/>
+  <text x="194" y="123" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">01 个人介绍</text>
+
+  <text x="114" y="272" font-size="128" font-weight="700" fill="#0A0E19" letter-spacing="-2">xxx</text>
+  <g transform="translate(120 306)">
+    <rect width="4" height="30" rx="2" fill="#00B8B8"/>
+    <text x="18" y="25" font-size="28" fill="#6C6E75">产品运营部 设计师</text>
+  </g>
+
+  <!-- 职责卡片 -->
+  <rect x="120" y="384" width="560" height="356" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+  <text x="160" y="436" font-size="20" fill="#A9ABAE" letter-spacing="3">岗位职责</text>
+  <text x="158" y="496" font-size="46" font-weight="700" fill="#0A0E19">团队 AI 提效</text>
+  <text x="160" y="546" font-size="23" fill="#6C6E75">基于 AI 搭建可复用的工具与平台，</text>
+  <text x="160" y="582" font-size="23" fill="#6C6E75">衔接设计、产品、运营、算法团队的工作流程</text>
+
+  <line x1="160" y1="626" x2="640" y2="626" stroke="#E6E7E8" stroke-width="1.5"/>
+  <g font-size="22" font-weight="700" fill="#0A0E19">
+    <g transform="translate(160 664)">
+      <rect width="40" height="40" rx="12" fill="#E5F8F8"/>
+      <path d="M12 28 L15 27 L27 15 L25 13 L13 25 Z" fill="none" stroke="#009C9C" stroke-width="2.2" stroke-linejoin="round"/>
+      <text x="54" y="28">设计能力</text>
+    </g>
+    <line x1="318" y1="668" x2="318" y2="700" stroke="#E6E7E8" stroke-width="1.5"/>
+    <g transform="translate(336 664)">
+      <rect width="40" height="40" rx="12" fill="#E5F8F8"/>
+      <path d="M16 14 L10 20 L16 26 M24 14 L30 20 L24 26" fill="none" stroke="#009C9C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="54" y="28">工程能力</text>
+    </g>
+    <line x1="494" y1="668" x2="494" y2="700" stroke="#E6E7E8" stroke-width="1.5"/>
+    <g transform="translate(512 664)">
+      <rect width="40" height="40" rx="12" fill="#E5F8F8"/>
+      <path d="M12 28 V22 M18 28 V16 M24 28 V19 M30 28 V12" fill="none" stroke="#009C9C" stroke-width="2.4" stroke-linecap="round"/>
+      <text x="54" y="28">运营能力</text>
+    </g>
+  </g>
+
+  <!-- ===== 右主图：我在中间，串起四个团队 ===== -->
+  <rect x="870" y="194" width="580" height="532" rx="140" fill="none" stroke="#CFEDED" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+
+  <g stroke="#00B8B8" stroke-width="3" stroke-linecap="round" class="flow">
+    <line x1="1160" y1="340" x2="1160" y2="238"/>
+    <line x1="1160" y1="580" x2="1160" y2="682"/>
+    <line x1="1040" y1="460" x2="980" y2="460"/>
+    <line x1="1280" y1="460" x2="1340" y2="460"/>
+  </g>
+
+  <!-- 团队节点 -->
+  <g font-size="28" font-weight="700" fill="#0A0E19">
+    <g transform="translate(1050 150)">
+      <rect width="220" height="88" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="52" cy="44" r="24" fill="#E5F8F8"/>
+      <path d="M42 54 L45 53 L57 41 L55 39 L43 51 Z" fill="none" stroke="#009C9C" stroke-width="2.2" stroke-linejoin="round"/>
+      <text x="92" y="54">设计</text>
+    </g>
+    <g transform="translate(1340 416)">
+      <rect width="220" height="88" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="52" cy="44" r="24" fill="#E5F8F8"/>
+      <path d="M52 33 L63 39 L52 45 L41 39 Z M41 45 L52 51 L63 45" fill="none" stroke="#009C9C" stroke-width="2.2" stroke-linejoin="round"/>
+      <text x="92" y="54">产品</text>
+    </g>
+    <g transform="translate(1050 682)">
+      <rect width="220" height="88" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="52" cy="44" r="24" fill="#E5F8F8"/>
+      <path d="M43 54 V48 M49 54 V42 M55 54 V45 M61 54 V37" fill="none" stroke="#009C9C" stroke-width="2.4" stroke-linecap="round"/>
+      <text x="92" y="54">运营</text>
+    </g>
+    <g transform="translate(760 416)">
+      <rect width="220" height="88" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="52" cy="44" r="24" fill="#E5F8F8"/>
+      <g fill="none" stroke="#009C9C" stroke-width="2.2">
+        <path d="M45 37 L59 37 M45 37 L52 51 M59 37 L52 51"/>
+      </g>
+      <g fill="#009C9C"><circle cx="45" cy="37" r="3.4"/><circle cx="59" cy="37" r="3.4"/><circle cx="52" cy="51" r="3.4"/></g>
+      <text x="92" y="54">算法</text>
+    </g>
+  </g>
+
+  <!-- 核心：我 -->
+  <circle class="halo h1" cx="1160" cy="460" r="150" fill="#00B8B8" fill-opacity=".10"/>
+  <circle cx="1160" cy="460" r="134" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/>
+  <circle cx="1160" cy="460" r="118" fill="url(#s1-core)"/>
+  <text x="1160" y="462" font-size="52" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-1">xxx</text>
+  <rect x="1078" y="482" width="164" height="36" rx="18" fill="#FFFFFF" fill-opacity=".18"/>
+  <text x="1160" y="507" font-size="19" fill="#FFFFFF" text-anchor="middle">AI 工具与工作流</text>
+
+  <!-- 页脚 -->
+  <line x1="120" y1="812" x2="1480" y2="812" stroke="#E6E7E8" stroke-width="1.5"/>
+  <text x="120" y="852" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text>
+  <text x="1480" y="852" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">01</text>
+</svg>
+<div class="note"><b>本页目的</b>：明确岗位定位与职责边界；<br><b>讲法</b>：先报岗位，再用主图说明在设计、产品、运营、算法之间的位置，最后点出三项能力；<br><b>时长</b>：30 秒。</div>
+</section>
+<section class="slide" data-i="2">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="s2-hero" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E5F8F8"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="s2-core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1CCACA"/>
+      <stop offset="1" stop-color="#009C9C"/>
+    </linearGradient>
+    <linearGradient id="s2-rcard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E5F8F8" stop-opacity=".7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="300" fill="url(#s2-hero)"/>
+
+  <!-- 页眉 -->
+  <rect x="120" y="70" width="148" height="40" rx="6" fill="#E5F8F8"/>
+  <text x="194" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">02 工作背景</text>
+  <text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">梳理团队内可由 AI 提效的工作节点</text>
+
+  <!-- ===== S 背景 ===== -->
+  <rect x="120" y="222" width="640" height="290" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+  <rect x="152" y="250" width="56" height="56" rx="12" fill="url(#s2-core)"/>
+  <text x="180" y="290" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text>
+  <text x="224" y="274" font-size="24" font-weight="700" fill="#0A0E19">背景<tspan dx="10" font-size="18" font-weight="400" fill="#A9ABAE">Situation</tspan></text>
+  <text x="224" y="302" font-size="19" fill="#6C6E75">AI 拓展了设计师的能力边界，现有协作模式未同步调整</text>
+
+  <!-- 碎片化任务示意 -->
+  <g stroke="#E6E7E8" stroke-width="1.5">
+    <rect x="160" y="344" width="58" height="34" rx="6" fill="#F3F5F6" transform="rotate(-8 189 361)"/>
+    <rect x="234" y="336" width="44" height="30" rx="6" fill="#F3F5F6" transform="rotate(10 256 351)"/>
+    <rect x="296" y="350" width="66" height="34" rx="6" fill="#F3F5F6" transform="rotate(-4 329 367)"/>
+    <rect x="172" y="398" width="40" height="30" rx="6" fill="#F3F5F6" transform="rotate(14 192 413)"/>
+    <rect x="228" y="392" width="70" height="36" rx="6" fill="#E5F8F8" stroke="#CFEDED" transform="rotate(-6 263 410)"/>
+    <rect x="314" y="404" width="48" height="30" rx="6" fill="#F3F5F6" transform="rotate(9 338 419)"/>
+    <rect x="158" y="448" width="62" height="32" rx="6" fill="#F3F5F6" transform="rotate(5 189 464)"/>
+    <rect x="240" y="446" width="44" height="30" rx="6" fill="#F3F5F6" transform="rotate(-12 262 461)"/>
+    <rect x="302" y="452" width="60" height="32" rx="6" fill="#E5F8F8" stroke="#CFEDED" transform="rotate(7 332 468)"/>
+  </g>
+
+  <g font-size="23" font-weight="700" fill="#0A0E19">
+    <g transform="translate(410 352)">
+      <rect width="32" height="32" rx="8" fill="#E5F8F8"/>
+      <path d="M9 16 H23 M18 11 L23 16 L18 21" fill="none" stroke="#009C9C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="46" y="24">设计职能后置</text>
+    </g>
+    <g transform="translate(410 408)">
+      <rect width="32" height="32" rx="8" fill="#E5F8F8"/>
+      <g fill="#009C9C"><rect x="8" y="8" width="6" height="6" rx="1.5"/><rect x="18" y="10" width="6" height="6" rx="1.5"/><rect x="10" y="18" width="6" height="6" rx="1.5"/></g>
+      <text x="46" y="24">任务碎片化且冗余</text>
+    </g>
+    <g transform="translate(410 464)">
+      <rect width="32" height="32" rx="8" fill="#E5F8F8"/>
+      <path d="M9 22 C13 22 13 12 16 12 C19 12 19 22 23 22" fill="none" stroke="#009C9C" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="46" y="24">手工重复任务占比高</text>
+    </g>
+  </g>
+
+  <!-- 箭头 -->
+  <circle cx="800" cy="367" r="22" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/>
+  <path d="M794 357 L804 367 L794 377" fill="none" stroke="#00B8B8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ===== T 任务 ===== -->
+  <rect x="840" y="222" width="640" height="290" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+  <rect x="872" y="250" width="56" height="56" rx="12" fill="url(#s2-core)"/>
+  <text x="900" y="290" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text>
+  <text x="944" y="274" font-size="24" font-weight="700" fill="#0A0E19">任务<tspan dx="10" font-size="18" font-weight="400" fill="#A9ABAE">Task</tspan></text>
+  <text x="944" y="302" font-size="19" fill="#6C6E75">基于 Web coding 与 AI 辅助设计，识别可提效节点</text>
+
+  <g>
+    <rect x="872" y="334" width="282" height="148" rx="12" fill="#F3F5F6"/>
+    <text x="896" y="372" font-size="18" font-weight="700" fill="#009C9C" letter-spacing="1">A  流程层面</text>
+    <text x="896" y="412" font-size="26" font-weight="700" fill="#0A0E19">工作环节</text>
+    <text x="896" y="450" font-size="18" fill="#6C6E75">梳理可交由 AI 处理的环节</text>
+
+    <rect x="1170" y="334" width="282" height="148" rx="12" fill="#F3F5F6"/>
+    <text x="1194" y="372" font-size="18" font-weight="700" fill="#009C9C" letter-spacing="1">B  业务层面</text>
+    <text x="1194" y="412" font-size="26" font-weight="700" fill="#0A0E19">核心资产</text>
+    <text x="1194" y="450" font-size="18" fill="#6C6E75">识别可借 AI 提效的业务资产</text>
+  </g>
+
+  <!-- ===== A & R 行动与结果 ===== -->
+  <g transform="translate(120 540)">
+    <rect width="30" height="30" rx="8" fill="url(#s2-core)"/>
+    <text x="15" y="22" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+    <rect x="36" width="30" height="30" rx="8" fill="url(#s2-core)"/>
+    <text x="51" y="22" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+    <text x="80" y="23" font-size="22" font-weight="700" fill="#0A0E19">行动与结果<tspan dx="10" font-size="17" font-weight="400" fill="#A9ABAE">Action &amp; Result</tspan></text>
+  </g>
+
+  <g id="s2-cards">
+    <!-- 卡片 1 -->
+    <g transform="translate(120 586)">
+      <rect width="437" height="200" rx="18" fill="url(#s2-rcard)" stroke="#E6E7E8" stroke-width="1.5"/>
+      <text x="28" y="44" font-size="17" font-weight="700" fill="#009C9C" letter-spacing="1">项目 01</text>
+      <text x="409" y="44" font-size="17" fill="#A9ABAE" text-anchor="end">第 03 页 →</text>
+      <text x="28" y="88" font-size="28" font-weight="700" fill="#0A0E19">项目名称</text>
+      <line x1="28" y1="116" x2="409" y2="116" stroke="#E6E7E8" stroke-width="1.5"/>
+      <text x="26" y="176" font-size="60" font-weight="700" fill="#00B8B8" letter-spacing="-1">XX%</text>
+      <text x="409" y="172" font-size="19" fill="#6C6E75" text-anchor="end">成果指标</text>
+    </g>
+    <!-- 卡片 2 -->
+    <g transform="translate(581 586)">
+      <rect width="437" height="200" rx="18" fill="url(#s2-rcard)" stroke="#E6E7E8" stroke-width="1.5"/>
+      <text x="28" y="44" font-size="17" font-weight="700" fill="#009C9C" letter-spacing="1">项目 02</text>
+      <text x="409" y="44" font-size="17" fill="#A9ABAE" text-anchor="end">第 07 页 →</text>
+      <text x="28" y="88" font-size="28" font-weight="700" fill="#0A0E19">项目名称</text>
+      <line x1="28" y1="116" x2="409" y2="116" stroke="#E6E7E8" stroke-width="1.5"/>
+      <text x="26" y="176" font-size="60" font-weight="700" fill="#00B8B8" letter-spacing="-1">XX<tspan font-size="30" dx="4">h</tspan></text>
+      <text x="409" y="172" font-size="19" fill="#6C6E75" text-anchor="end">成果指标</text>
+    </g>
+    <!-- 卡片 3 -->
+    <g transform="translate(1042 586)">
+      <rect width="437" height="200" rx="18" fill="url(#s2-rcard)" stroke="#E6E7E8" stroke-width="1.5"/>
+      <text x="28" y="44" font-size="17" font-weight="700" fill="#009C9C" letter-spacing="1">项目 03</text>
+      <text x="409" y="44" font-size="17" fill="#A9ABAE" text-anchor="end">第 09 页 →</text>
+      <text x="28" y="88" font-size="28" font-weight="700" fill="#0A0E19">项目名称</text>
+      <line x1="28" y1="116" x2="409" y2="116" stroke="#E6E7E8" stroke-width="1.5"/>
+      <text x="26" y="176" font-size="60" font-weight="700" fill="#00B8B8" letter-spacing="-1">XX<tspan font-size="30" dx="4">倍</tspan></text>
+      <text x="409" y="172" font-size="19" fill="#6C6E75" text-anchor="end">成果指标</text>
+    </g>
+  </g>
+
+  <!-- 页脚 -->
+  <line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/>
+  <text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text>
+  <text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">02</text>
+</svg>
+<div class="note"><b>本页目的</b>：给出全部工作的总框架，评审据此预期后续内容；<br><b>讲法</b>：S 与 T 各讲一句，底部三张卡只报项目名称与核心数字，不展开；<br><b>口径</b>：三张卡的数字须与各项目成果页一致；<br><b>时长</b>：60 秒。</div>
+</section>
+<section class="slide" data-i="3">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p3-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p3-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p3-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p3-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p3-hero)"/><rect x="120" y="70" width="166" height="40" rx="6" fill="#E5F8F8"/><text x="203.0" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">03 项目 01</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">项目名称<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明核心痛点</tspan></text><rect x="1312" y="72" width="36" height="36" rx="8" fill="url(#p3-core)"/><text x="1330" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text><rect x="1356" y="72" width="36" height="36" rx="8" fill="url(#p3-core)"/><text x="1374" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text><rect x="1400" y="72" width="36" height="36" rx="8" fill="#F3F5F6"/><text x="1418" y="97" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="middle">A</text><rect x="1444" y="72" width="36" height="36" rx="8" fill="#F3F5F6"/><text x="1462" y="97" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="middle">R</text><rect x="120" y="226" width="560" height="376" rx="18" fill="#FEEFF2"/><text x="152" y="272" font-size="20" font-weight="700" fill="#F7415F" letter-spacing="2">核心痛点</text><text x="152" y="310" font-size="22" fill="#6C6E75">每周投入在 XX 上的工时</text><text x="144" y="470" font-size="150" font-weight="700" fill="#F7415F" letter-spacing="-3">XX<tspan font-size="64" dx="10">h</tspan></text><text x="152" y="532" font-size="20" fill="#6C6E75">占团队总工时</text><text x="648" y="532" font-size="22" font-weight="700" fill="#F7415F" text-anchor="end">XX%</text><rect x="152" y="550" width="496" height="14" rx="7" fill="#FFFFFF"/><rect x="152" y="550" width="200" height="14" rx="7" fill="#F7415F"/><rect x="712" y="226" width="768" height="112" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="760" cy="282" r="22" fill="#FEEFF2"/><text x="760" y="289" font-size="20" font-weight="700" fill="#F7415F" text-anchor="middle">1</text><text x="802" y="274" font-size="26" font-weight="700" fill="#0A0E19">痛点标题</text><text x="802" y="310" font-size="19" fill="#6C6E75">影响对象与发生场景</text><text x="1448" y="270" font-size="18" fill="#A9ABAE" text-anchor="end">每周发生</text><text x="1448" y="314" font-size="38" font-weight="700" fill="#F7415F" text-anchor="end">XX<tspan font-size="20" dx="4">次</tspan></text><rect x="712" y="358" width="768" height="112" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="760" cy="414" r="22" fill="#FEEFF2"/><text x="760" y="421" font-size="20" font-weight="700" fill="#F7415F" text-anchor="middle">2</text><text x="802" y="406" font-size="26" font-weight="700" fill="#0A0E19">痛点标题</text><text x="802" y="442" font-size="19" fill="#6C6E75">影响对象与发生场景</text><text x="1448" y="402" font-size="18" fill="#A9ABAE" text-anchor="end">单次耗时</text><text x="1448" y="446" font-size="38" font-weight="700" fill="#F7415F" text-anchor="end">XX<tspan font-size="20" dx="4">h</tspan></text><rect x="712" y="490" width="768" height="112" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="760" cy="546" r="22" fill="#FEEFF2"/><text x="760" y="553" font-size="20" font-weight="700" fill="#F7415F" text-anchor="middle">3</text><text x="802" y="538" font-size="26" font-weight="700" fill="#0A0E19">痛点标题</text><text x="802" y="574" font-size="19" fill="#6C6E75">影响对象与发生场景</text><text x="1448" y="534" font-size="18" fill="#A9ABAE" text-anchor="end">涉及人数</text><text x="1448" y="578" font-size="38" font-weight="700" fill="#F7415F" text-anchor="end">XX<tspan font-size="20" dx="4">人</tspan></text><rect x="120" y="636" width="1360" height="150" rx="18" fill="#E5F8F8" stroke="#CFEDED" stroke-width="1.5"/><rect x="152" y="683" width="56" height="56" rx="12" fill="url(#p3-core)"/><text x="180" y="723" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text><text x="232" y="696" font-size="20" fill="#6C6E75" letter-spacing="2">任务目标</text><text x="232" y="744" font-size="32" font-weight="700" fill="#0A0E19"><tspan fill="#0A0E19">将 </tspan><tspan fill="#009C9C">XX 环节</tspan><tspan fill="#0A0E19"> 的耗时从 </tspan><tspan fill="#F7415F">XX h</tspan><tspan fill="#0A0E19"> 缩短到 </tspan><tspan fill="#009C9C">XX h</tspan></text><rect x="1313" y="689" width="135" height="44" rx="22" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><text x="1380.5" y="718" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle">投入 X 人</text><rect x="1166" y="689" width="135" height="44" rx="22" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><text x="1233.5" y="718" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle">时限 X 周</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">03</text>
+</svg>
+<div class="note"><b>本页回答</b>：这个问题为什么值得解决；<br><b>适用</b>：痛点可用一个总量数字概括的项目，例如工时、次数、成本；<br><b>讲法</b>：先报左侧大数字，再逐条讲三个痛点，每条给出一个数字和一个受影响的角色，最后读出任务目标；<br><b>口径</b>：大数字须注明统计周期与来源，例如近 4 周工时登记；<br><b>时长</b>：90 秒。</div>
+</section>
+<section class="slide" data-i="4">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p4-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p4-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p4-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p4-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p4-hero)"/><rect x="120" y="70" width="166" height="40" rx="6" fill="#E5F8F8"/><text x="203.0" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">04 项目 01</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">方案全景<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明方案与覆盖范围</tspan></text><rect x="1312" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1330" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">S</text><rect x="1356" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1374" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">T</text><rect x="1400" y="72" width="36" height="36" rx="8" fill="url(#p4-core)"/><text x="1418" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text><rect x="1444" y="72" width="36" height="36" rx="8" fill="#F3F5F6"/><text x="1462" y="97" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="middle">R</text><text x="120" y="252" font-size="18" font-weight="700" fill="#A9ABAE" letter-spacing="3">输入</text><rect x="120" y="270" width="260" height="96" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><rect x="140" y="298" width="40" height="40" rx="10" fill="#F3F5F6"/><path d="M151 310 H169 M151 318 H169 M151 326 H163" stroke="#A9ABAE" stroke-width="2" stroke-linecap="round"/><text x="196" y="314" font-size="22" font-weight="700" fill="#0A0E19">输入 1</text><text x="196" y="344" font-size="17" fill="#6C6E75">示例：需求文档</text><line x1="388" y1="318" x2="442" y2="318" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round"/><path d="M435 311 L444 318 L435 325" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="120" y="390" width="260" height="96" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><rect x="140" y="418" width="40" height="40" rx="10" fill="#F3F5F6"/><path d="M151 430 H169 M151 438 H169 M151 446 H163" stroke="#A9ABAE" stroke-width="2" stroke-linecap="round"/><text x="196" y="434" font-size="22" font-weight="700" fill="#0A0E19">输入 2</text><text x="196" y="464" font-size="17" fill="#6C6E75">示例：设计规范</text><line x1="388" y1="438" x2="442" y2="438" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round"/><path d="M435 431 L444 438 L435 445" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="120" y="510" width="260" height="96" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><rect x="140" y="538" width="40" height="40" rx="10" fill="#F3F5F6"/><path d="M151 550 H169 M151 558 H169 M151 566 H163" stroke="#A9ABAE" stroke-width="2" stroke-linecap="round"/><text x="196" y="554" font-size="22" font-weight="700" fill="#0A0E19">输入 3</text><text x="196" y="584" font-size="17" fill="#6C6E75">示例：业务数据</text><line x1="388" y1="558" x2="442" y2="558" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round"/><path d="M435 551 L444 558 L435 565" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="450" y="226" width="700" height="414" rx="18" fill="#FFFFFF" stroke="#00B8B8" stroke-width="2"/><text x="482" y="280" font-size="30" font-weight="700" fill="#0A0E19">平台名称</text><rect x="998" y="252" width="120" height="36" rx="18" fill="#E5F8F8"/><text x="1058" y="276" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">本人主导</text><rect x="482" y="310" width="200" height="298" rx="14" fill="#F3F5F6"/><rect x="502" y="332" width="44" height="28" rx="8" fill="url(#p4-core)"/><text x="524" y="352" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI</text><text x="502" y="410" font-size="26" font-weight="700" fill="#0A0E19">模块 1</text><text x="502" y="448" font-size="18" fill="#6C6E75">一句话写明</text><text x="502" y="474" font-size="18" fill="#6C6E75">模块的功能</text><line x1="502" y1="528" x2="662" y2="528" stroke="#DDDFE2" stroke-width="1.5"/><circle cx="508" cy="562" r="5" fill="#00B8B8"/><text x="522" y="568" font-size="18" font-weight="700" fill="#009C9C">独立完成</text><rect x="700" y="310" width="200" height="298" rx="14" fill="#F3F5F6"/><rect x="720" y="332" width="44" height="28" rx="8" fill="url(#p4-core)"/><text x="742" y="352" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI</text><text x="720" y="410" font-size="26" font-weight="700" fill="#0A0E19">模块 2</text><text x="720" y="448" font-size="18" fill="#6C6E75">一句话写明</text><text x="720" y="474" font-size="18" fill="#6C6E75">模块的功能</text><line x1="720" y1="528" x2="880" y2="528" stroke="#DDDFE2" stroke-width="1.5"/><circle cx="726" cy="562" r="5" fill="#00B8B8"/><text x="740" y="568" font-size="18" font-weight="700" fill="#009C9C">独立完成</text><rect x="918" y="310" width="200" height="298" rx="14" fill="#F3F5F6"/><rect x="938" y="332" width="44" height="28" rx="8" fill="url(#p4-core)"/><text x="960" y="352" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI</text><text x="938" y="410" font-size="26" font-weight="700" fill="#0A0E19">模块 3</text><text x="938" y="448" font-size="18" fill="#6C6E75">一句话写明</text><text x="938" y="474" font-size="18" fill="#6C6E75">模块的功能</text><line x1="938" y1="528" x2="1098" y2="528" stroke="#DDDFE2" stroke-width="1.5"/><circle cx="944" cy="562" r="5" fill="#A9ABAE"/><text x="958" y="568" font-size="18" font-weight="700" fill="#6C6E75">协作完成</text><text x="1220" y="252" font-size="18" font-weight="700" fill="#A9ABAE" letter-spacing="3">输出</text><line x1="1156" y1="308" x2="1212" y2="308" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round"/><path d="M1205 301 L1214 308 L1205 315" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="1220" y="270" width="260" height="76" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1246" cy="308" r="6" fill="#00B8B8"/><text x="1262" y="316" font-size="22" font-weight="700" fill="#0A0E19">设计团队</text><text x="1460" y="316" font-size="18" font-weight="700" fill="#009C9C" text-anchor="end">XX 次</text><line x1="1156" y1="400" x2="1212" y2="400" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round"/><path d="M1205 393 L1214 400 L1205 407" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="1220" y="362" width="260" height="76" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1246" cy="400" r="6" fill="#00B8B8"/><text x="1262" y="408" font-size="22" font-weight="700" fill="#0A0E19">产品团队</text><text x="1460" y="408" font-size="18" font-weight="700" fill="#009C9C" text-anchor="end">XX 次</text><line x1="1156" y1="492" x2="1212" y2="492" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round"/><path d="M1205 485 L1214 492 L1205 499" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="1220" y="454" width="260" height="76" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1246" cy="492" r="6" fill="#00B8B8"/><text x="1262" y="500" font-size="22" font-weight="700" fill="#0A0E19">运营团队</text><text x="1460" y="500" font-size="18" font-weight="700" fill="#009C9C" text-anchor="end">XX 次</text><line x1="1156" y1="584" x2="1212" y2="584" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round"/><path d="M1205 577 L1214 584 L1205 591" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="1220" y="546" width="260" height="76" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1246" cy="584" r="6" fill="#00B8B8"/><text x="1262" y="592" font-size="22" font-weight="700" fill="#0A0E19">算法团队</text><text x="1460" y="592" font-size="18" font-weight="700" fill="#009C9C" text-anchor="end">XX 次</text><rect x="120" y="668" width="4" height="24" rx="2" fill="#00B8B8"/><text x="136" y="688" font-size="22" font-weight="700" fill="#0A0E19">本人分工</text><rect x="120" y="708" width="316" height="78" rx="14" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><circle cx="158" cy="747" r="18" fill="#E5F8F8"/><text x="158" y="754" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">1</text><text x="190" y="756" font-size="24" font-weight="700" fill="#0A0E19">需求调研</text><text x="412" y="755" font-size="18" fill="#A9ABAE" text-anchor="end">X 周</text><path d="M448 740 L456 747 L448 754" fill="none" stroke="#00B8B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="468" y="708" width="316" height="78" rx="14" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><circle cx="506" cy="747" r="18" fill="#E5F8F8"/><text x="506" y="754" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">2</text><text x="538" y="756" font-size="24" font-weight="700" fill="#0A0E19">方案设计</text><text x="760" y="755" font-size="18" fill="#A9ABAE" text-anchor="end">X 周</text><path d="M796 740 L804 747 L796 754" fill="none" stroke="#00B8B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="816" y="708" width="316" height="78" rx="14" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><circle cx="854" cy="747" r="18" fill="#E5F8F8"/><text x="854" y="754" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">3</text><text x="886" y="756" font-size="24" font-weight="700" fill="#0A0E19">开发上线</text><text x="1108" y="755" font-size="18" fill="#A9ABAE" text-anchor="end">X 周</text><path d="M1144 740 L1152 747 L1144 754" fill="none" stroke="#00B8B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="1164" y="708" width="316" height="78" rx="14" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><circle cx="1202" cy="747" r="18" fill="#E5F8F8"/><text x="1202" y="754" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">4</text><text x="1234" y="756" font-size="24" font-weight="700" fill="#0A0E19">推广培训</text><text x="1456" y="755" font-size="18" fill="#A9ABAE" text-anchor="end">X 周</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">04</text>
+</svg>
+<div class="note"><b>本页回答</b>：做了什么，覆盖哪些环节；<br><b>适用</b>：搭建平台或工具体系的项目；<br><b>讲法</b>：按输入、平台、输出从左到右讲，模块不超过 3 个；底部写明本人分工，区分独立完成与协作完成，避免评审误判个人贡献；<br><b>时长</b>：90 秒。</div>
+</section>
+<section class="slide" data-i="5">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p5-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p5-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p5-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p5-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p5-hero)"/><rect x="120" y="70" width="166" height="40" rx="6" fill="#E5F8F8"/><text x="203.0" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">05 项目 01</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">关键行动<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明推进节奏</tspan></text><rect x="1312" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1330" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">S</text><rect x="1356" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1374" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">T</text><rect x="1400" y="72" width="36" height="36" rx="8" fill="url(#p5-core)"/><text x="1418" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text><rect x="1444" y="72" width="36" height="36" rx="8" fill="#F3F5F6"/><text x="1462" y="97" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="middle">R</text><rect x="120" y="230" width="316" height="200" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="148" y="276" font-size="18" font-weight="700" fill="#009C9C">MM.DD</text><text x="148" y="324" font-size="26" font-weight="700" fill="#0A0E19">阶段 1 名称</text><text x="148" y="364" font-size="19" fill="#6C6E75">关键动作占位</text><text x="148" y="398" font-size="19" font-weight="700" fill="#009C9C">决策：选择 XX 方案</text><line x1="278" y1="438" x2="278" y2="728" stroke="#CFEDED" stroke-width="2" stroke-dasharray="4 6"/><rect x="468" y="230" width="316" height="200" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="496" y="276" font-size="18" font-weight="700" fill="#009C9C">MM.DD</text><text x="496" y="324" font-size="26" font-weight="700" fill="#0A0E19">阶段 2 名称</text><text x="496" y="364" font-size="19" fill="#6C6E75">关键动作占位</text><text x="496" y="398" font-size="19" font-weight="700" fill="#009C9C">决策：选择 XX 方案</text><line x1="626" y1="438" x2="626" y2="693" stroke="#CFEDED" stroke-width="2" stroke-dasharray="4 6"/><rect x="816" y="230" width="316" height="200" rx="18" fill="url(#p5-core)"/><text x="844" y="276" font-size="18" font-weight="700" fill="#FFFFFF">MM.DD</text><rect x="1004" y="252" width="100" height="32" rx="16" fill="#FFFFFF" fill-opacity=".22"/><text x="1054" y="274" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">关键转折</text><text x="844" y="324" font-size="26" font-weight="700" fill="#FFFFFF">阶段 3 名称</text><text x="844" y="364" font-size="19" fill="#FFFFFF" fill-opacity=".9">关键动作占位</text><text x="844" y="398" font-size="19" font-weight="700" fill="#FFFFFF">决策：选择 XX 方案</text><line x1="974" y1="438" x2="974" y2="588" stroke="#00B8B8" stroke-width="2" stroke-dasharray="4 6"/><rect x="1164" y="230" width="316" height="200" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="1192" y="276" font-size="18" font-weight="700" fill="#009C9C">MM.DD</text><text x="1192" y="324" font-size="26" font-weight="700" fill="#0A0E19">阶段 4 名称</text><text x="1192" y="364" font-size="19" fill="#6C6E75">关键动作占位</text><text x="1192" y="398" font-size="19" font-weight="700" fill="#009C9C">决策：选择 XX 方案</text><line x1="1322" y1="438" x2="1322" y2="536" stroke="#CFEDED" stroke-width="2" stroke-dasharray="4 6"/><line x1="120" y1="770" x2="1480" y2="770" stroke="#DDDFE2" stroke-width="1.5"/><path d="M120,768 C200,766 240,744 278,740 S540,716 626,705 S880,650 974,600 S1230,556 1322,548 S1440,540 1480,538 L1480,770 L120,770 Z" fill="url(#p5-area)"/><path d="M120,768 C200,766 240,744 278,740 S540,716 626,705 S880,650 974,600 S1230,556 1322,548 S1440,540 1480,538" fill="none" stroke="#00B8B8" stroke-width="4" stroke-linecap="round"/><text x="120" y="500" font-size="18" fill="#A9ABAE">累计使用人数</text><text x="1480" y="506" font-size="40" font-weight="700" fill="#00B8B8" text-anchor="end">XX<tspan font-size="20" dx="4">人</tspan></text><circle cx="278" cy="740" r="7" fill="#FFFFFF" stroke="#00B8B8" stroke-width="3"/><text x="294" y="726" font-size="18" font-weight="700" fill="#009C9C">XX 人</text><circle cx="626" cy="705" r="7" fill="#FFFFFF" stroke="#00B8B8" stroke-width="3"/><text x="642" y="691" font-size="18" font-weight="700" fill="#009C9C">XX 人</text><circle cx="974" cy="600" r="11" fill="#00B8B8" stroke="#FFFFFF" stroke-width="3"/><text x="990" y="586" font-size="18" font-weight="700" fill="#009C9C">XX 人</text><circle cx="1322" cy="548" r="7" fill="#FFFFFF" stroke="#00B8B8" stroke-width="3"/><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">05</text>
+</svg>
+<div class="note"><b>本页回答</b>：怎么推进的，关键决策是什么；<br><b>适用</b>：周期较长、经过多轮迭代的主项目；<br><b>讲法</b>：每个阶段讲一个决策及原因，重点讲高亮的关键转折；曲线用于说明每次行动后使用人数的变化；<br><b>时长</b>：90 秒。</div>
+</section>
+<section class="slide" data-i="6">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p6-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p6-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p6-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p6-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p6-hero)"/><rect x="120" y="70" width="166" height="40" rx="6" fill="#E5F8F8"/><text x="203.0" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">06 项目 01</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">项目成果<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明最主要的成果</tspan></text><rect x="1312" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1330" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">S</text><rect x="1356" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1374" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">T</text><rect x="1400" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1418" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">A</text><rect x="1444" y="72" width="36" height="36" rx="8" fill="url(#p6-core)"/><text x="1462" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text><rect x="120" y="226" width="840" height="124" rx="18" fill="#E5F8F8"/><text x="152" y="266" font-size="22" font-weight="700" fill="#0A0E19">指标 1 名称</text><text x="152" y="302" font-size="16" fill="#A9ABAE">改进前</text><rect x="220" y="287" width="520" height="20" rx="10" fill="#DDDFE2"/><text x="752" y="303" font-size="18" fill="#6C6E75">XX h</text><text x="152" y="332" font-size="16" font-weight="700" fill="#009C9C">改进后</text><rect x="220" y="317" width="180" height="20" rx="10" fill="url(#p6-core)"/><text x="412" y="333" font-size="18" font-weight="700" fill="#009C9C">XX h</text><text x="928" y="270" font-size="16" fill="#A9ABAE" text-anchor="end">降低</text><text x="928" y="322" font-size="48" font-weight="700" fill="#009C9C" text-anchor="end">XX%</text><rect x="120" y="366" width="840" height="124" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="152" y="406" font-size="22" font-weight="700" fill="#0A0E19">指标 2 名称</text><text x="152" y="442" font-size="16" fill="#A9ABAE">改进前</text><rect x="220" y="427" width="520" height="20" rx="10" fill="#DDDFE2"/><text x="752" y="443" font-size="18" fill="#6C6E75">XX h</text><text x="152" y="472" font-size="16" font-weight="700" fill="#009C9C">改进后</text><rect x="220" y="457" width="260" height="20" rx="10" fill="url(#p6-core)"/><text x="492" y="473" font-size="18" font-weight="700" fill="#009C9C">XX h</text><text x="928" y="410" font-size="16" fill="#A9ABAE" text-anchor="end">降低</text><text x="928" y="462" font-size="40" font-weight="700" fill="#009C9C" text-anchor="end">XX%</text><rect x="120" y="506" width="840" height="124" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="152" y="546" font-size="22" font-weight="700" fill="#0A0E19">指标 3 名称</text><text x="152" y="582" font-size="16" fill="#A9ABAE">改进前</text><rect x="220" y="567" width="170" height="20" rx="10" fill="#DDDFE2"/><text x="402" y="583" font-size="18" fill="#6C6E75">XX 个</text><text x="152" y="612" font-size="16" font-weight="700" fill="#009C9C">改进后</text><rect x="220" y="597" width="520" height="20" rx="10" fill="url(#p6-core)"/><text x="752" y="613" font-size="18" font-weight="700" fill="#009C9C">XX 个</text><text x="928" y="550" font-size="16" fill="#A9ABAE" text-anchor="end">提升</text><text x="928" y="602" font-size="40" font-weight="700" fill="#009C9C" text-anchor="end">XX 倍</text><text x="1000" y="252" font-size="18" font-weight="700" fill="#A9ABAE" letter-spacing="3">用户反馈</text><rect x="1000" y="270" width="480" height="170" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="1026" y="346" font-size="64" font-weight="700" fill="#00B8B8">“</text><text x="1072" y="330" font-size="22" fill="#0A0E19">用户原话占位，</text><text x="1072" y="364" font-size="22" fill="#0A0E19">保留原文，不改写</text><text x="1072" y="410" font-size="18" fill="#A9ABAE">XX 团队　岗位</text><rect x="1000" y="456" width="480" height="170" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="1026" y="532" font-size="64" font-weight="700" fill="#00B8B8">“</text><text x="1072" y="516" font-size="22" fill="#0A0E19">用户原话占位，</text><text x="1072" y="550" font-size="22" fill="#0A0E19">保留原文，不改写</text><text x="1072" y="596" font-size="18" fill="#A9ABAE">XX 团队　岗位</text><rect x="120" y="668" width="4" height="24" rx="2" fill="#00B8B8"/><text x="136" y="688" font-size="22" font-weight="700" fill="#0A0E19">沉淀资产</text><rect x="120" y="708" width="316" height="78" rx="14" fill="#F3F5F6"/><text x="148" y="760" font-size="36" font-weight="700" fill="#0A0E19">XX<tspan font-size="20" dx="4">个</tspan></text><text x="410" y="756" font-size="20" fill="#6C6E75" text-anchor="end">可复用组件</text><rect x="468" y="708" width="316" height="78" rx="14" fill="#F3F5F6"/><text x="496" y="760" font-size="36" font-weight="700" fill="#0A0E19">XX<tspan font-size="20" dx="4">套</tspan></text><text x="758" y="756" font-size="20" fill="#6C6E75" text-anchor="end">模板</text><rect x="816" y="708" width="316" height="78" rx="14" fill="#F3F5F6"/><text x="844" y="760" font-size="36" font-weight="700" fill="#0A0E19">XX<tspan font-size="20" dx="4">篇</tspan></text><text x="1106" y="756" font-size="20" fill="#6C6E75" text-anchor="end">规范文档</text><rect x="1164" y="708" width="316" height="78" rx="14" fill="#F3F5F6"/><text x="1192" y="760" font-size="36" font-weight="700" fill="#0A0E19">XX<tspan font-size="20" dx="4">人</tspan></text><text x="1454" y="756" font-size="20" fill="#6C6E75" text-anchor="end">培训覆盖</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">06</text>
+</svg>
+<div class="note"><b>本页回答</b>：效果有多大，是否可信；<br><b>讲法</b>：先讲第一行变化最大的指标，再用用户原话作定性佐证，最后讲沉淀资产，说明成果可复用；<br><b>口径</b>：前后对比须使用同一统计口径与周期；用户原话保留原文；<br><b>时长</b>：60 秒。</div>
+</section>
+<section class="slide" data-i="7">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p7-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p7-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p7-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p7-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p7-hero)"/><rect x="120" y="70" width="166" height="40" rx="6" fill="#E5F8F8"/><text x="203.0" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">07 项目 02</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">项目名称<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明核心痛点</tspan></text><rect x="1312" y="72" width="36" height="36" rx="8" fill="url(#p7-core)"/><text x="1330" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text><rect x="1356" y="72" width="36" height="36" rx="8" fill="url(#p7-core)"/><text x="1374" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text><rect x="1400" y="72" width="36" height="36" rx="8" fill="#F3F5F6"/><text x="1418" y="97" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="middle">A</text><rect x="1444" y="72" width="36" height="36" rx="8" fill="#F3F5F6"/><text x="1462" y="97" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="middle">R</text><text x="120" y="264" font-size="24" font-weight="700" fill="#0A0E19">单个需求从提出到上线，平均耗时<tspan fill="#F7415F" dx="8">XX 天</tspan></text><rect x="120" y="290" width="157" height="100" rx="14" fill="#F3F5F6"/><text x="140" y="334" font-size="20" font-weight="700" fill="#0A0E19">沟通需求</text><text x="140" y="368" font-size="18" fill="#6C6E75">XX 天</text><rect x="283" y="290" width="402" height="100" rx="14" fill="#F7415F"/><text x="303" y="334" font-size="20" font-weight="700" fill="#FFFFFF">等待排期</text><text x="303" y="368" font-size="18" fill="#FFFFFF" fill-opacity=".9">XX 天</text><rect x="691" y="290" width="293" height="100" rx="14" fill="#F3F5F6"/><text x="711" y="334" font-size="20" font-weight="700" fill="#0A0E19">设计制作</text><text x="711" y="368" font-size="18" fill="#6C6E75">XX 天</text><rect x="990" y="290" width="348" height="100" rx="14" fill="#F7415F"/><text x="1010" y="334" font-size="20" font-weight="700" fill="#FFFFFF">反复修改</text><text x="1010" y="368" font-size="18" fill="#FFFFFF" fill-opacity=".9">XX 天</text><rect x="1344" y="290" width="130" height="100" rx="14" fill="#F3F5F6"/><text x="1364" y="334" font-size="20" font-weight="700" fill="#0A0E19">交付上线</text><text x="1364" y="368" font-size="18" fill="#6C6E75">XX 天</text><rect x="120" y="420" width="400" height="182" rx="18" fill="#FEEFF2"/><text x="152" y="466" font-size="20" fill="#6C6E75">等待与返工合计占比</text><text x="146" y="568" font-size="96" font-weight="700" fill="#F7415F" letter-spacing="-2">XX<tspan font-size="48" dx="4">%</tspan></text><rect x="540" y="420" width="300" height="182" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><rect x="564" y="444" width="96" height="32" rx="16" fill="#FEEFF2"/><text x="612.0" y="466" font-size="17" font-weight="700" fill="#F7415F" text-anchor="middle">运营同学</text><text x="564" y="524" font-size="21" font-weight="700" fill="#0A0E19">场景描述占位</text><text x="564" y="560" font-size="18" fill="#6C6E75">写明具体发生的情况</text><rect x="860" y="420" width="300" height="182" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><rect x="884" y="444" width="96" height="32" rx="16" fill="#FEEFF2"/><text x="932.0" y="466" font-size="17" font-weight="700" fill="#F7415F" text-anchor="middle">产品经理</text><text x="884" y="524" font-size="21" font-weight="700" fill="#0A0E19">场景描述占位</text><text x="884" y="560" font-size="18" fill="#6C6E75">写明具体发生的情况</text><rect x="1180" y="420" width="300" height="182" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><rect x="1204" y="444" width="79" height="32" rx="16" fill="#FEEFF2"/><text x="1243.5" y="466" font-size="17" font-weight="700" fill="#F7415F" text-anchor="middle">设计师</text><text x="1204" y="524" font-size="21" font-weight="700" fill="#0A0E19">场景描述占位</text><text x="1204" y="560" font-size="18" fill="#6C6E75">写明具体发生的情况</text><rect x="120" y="636" width="1360" height="150" rx="18" fill="#E5F8F8" stroke="#CFEDED" stroke-width="1.5"/><rect x="152" y="683" width="56" height="56" rx="12" fill="url(#p7-core)"/><text x="180" y="723" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text><text x="232" y="696" font-size="20" fill="#6C6E75" letter-spacing="2">任务目标</text><text x="232" y="744" font-size="32" font-weight="700" fill="#0A0E19"><tspan fill="#0A0E19">将 </tspan><tspan fill="#009C9C">XX 环节</tspan><tspan fill="#0A0E19"> 的耗时从 </tspan><tspan fill="#F7415F">XX h</tspan><tspan fill="#0A0E19"> 缩短到 </tspan><tspan fill="#009C9C">XX h</tspan></text><rect x="1313" y="689" width="135" height="44" rx="22" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><text x="1380.5" y="718" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle">时限 X 周</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">07</text>
+</svg>
+<div class="note"><b>本页回答</b>：时间耗在哪里；<br><b>适用</b>：环节多、等待和返工占比高的流程类项目；<br><b>讲法</b>：先报总天数，再指出两段红色的非必要耗时，下方三张卡各讲一个角色遇到的真实场景；<br><b>数据来源</b>：需求管理系统中各状态的停留时长；<br><b>时长</b>：60 秒。</div>
+</section>
+<section class="slide" data-i="8">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="s3-hero" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E5F8F8"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="s3-core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1CCACA"/>
+      <stop offset="1" stop-color="#009C9C"/>
+    </linearGradient>
+    <pattern id="s3-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="300" fill="url(#s3-hero)"/>
+
+  <!-- 页眉 -->
+  <rect x="120" y="70" width="148" height="40" rx="6" fill="#E5F8F8"/>
+  <text x="194" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">08 项目 02</text>
+  <text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">项目名称<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明采取的方案</tspan></text>
+
+  <!-- ===== 主图：流程前后对比 ===== -->
+  <!-- 改进前 -->
+  <rect x="120" y="226" width="940" height="170" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+  <text x="152" y="270" font-size="22" font-weight="700" fill="#6C6E75">改进前</text>
+  <text x="1028" y="270" font-size="20" fill="#A9ABAE" text-anchor="end">XX 个步骤，耗时 XX h</text>
+  <g font-size="20" font-weight="700" fill="#6C6E75" text-anchor="middle">
+    <rect x="152" y="304" width="124" height="60" rx="12" fill="#F3F5F6"/><text x="214" y="341">步骤 1</text>
+    <rect x="300" y="304" width="124" height="60" rx="12" fill="#F3F5F6"/><text x="362" y="341">步骤 2</text>
+    <rect x="448" y="304" width="124" height="60" rx="12" fill="#F3F5F6"/><text x="510" y="341">步骤 3</text>
+    <rect x="596" y="304" width="124" height="60" rx="12" fill="#F3F5F6"/><text x="658" y="341">步骤 4</text>
+    <rect x="744" y="304" width="124" height="60" rx="12" fill="#F3F5F6"/><text x="806" y="341">步骤 5</text>
+    <rect x="892" y="304" width="136" height="60" rx="12" fill="#F3F5F6"/><text x="960" y="341">步骤 6</text>
+  </g>
+  <g fill="none" stroke="#A9ABAE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M284 328 L291 334 L284 340"/><path d="M432 328 L439 334 L432 340"/>
+    <path d="M580 328 L587 334 L580 340"/><path d="M728 328 L735 334 L728 340"/>
+    <path d="M876 328 L883 334 L876 340"/>
+  </g>
+
+  <!-- 改进后 -->
+  <rect x="120" y="420" width="940" height="170" rx="18" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/>
+  <text x="152" y="464" font-size="22" font-weight="700" fill="#009C9C">改进后</text>
+  <text x="1028" y="464" font-size="20" fill="#009C9C" text-anchor="end">XX 个步骤，耗时 XX h</text>
+  <g font-size="20" font-weight="700" text-anchor="middle">
+    <rect x="152" y="498" width="124" height="60" rx="12" fill="#E5F8F8"/><text x="214" y="535" fill="#009C9C">步骤 1</text>
+    <rect x="300" y="498" width="220" height="60" rx="12" fill="url(#s3-core)"/>
+    <text x="410" y="535" fill="#FFFFFF">AI 工具名称</text>
+    <rect x="544" y="498" width="124" height="60" rx="12" fill="#E5F8F8"/><text x="606" y="535" fill="#009C9C">步骤 2</text>
+  </g>
+  <g fill="none" stroke="#00B8B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M284 522 L291 528 L284 534"/><path d="M528 522 L535 528 L528 534"/>
+  </g>
+  <rect x="692" y="498" width="336" height="60" rx="12" fill="none" stroke="#00B8B8" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <text x="860" y="536" font-size="22" font-weight="700" fill="#00B8B8" text-anchor="middle">节省 XX h</text>
+
+  <!-- ===== 成果 ===== -->
+  <rect x="1092" y="226" width="388" height="364" rx="18" fill="url(#s3-core)"/>
+  <rect x="1092" y="226" width="388" height="364" rx="18" fill="url(#s3-dots)"/>
+  <text x="1128" y="276" font-size="20" fill="#FFFFFF" fill-opacity=".85" letter-spacing="2">项目成果</text>
+  <text x="1122" y="400" font-size="120" font-weight="700" fill="#FFFFFF" letter-spacing="-3">XX<tspan font-size="64" dx="6">%</tspan></text>
+  <text x="1128" y="442" font-size="24" fill="#FFFFFF">效率提升</text>
+  <line x1="1128" y1="480" x2="1444" y2="480" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5"/>
+  <g fill="#FFFFFF">
+    <text x="1128" y="534" font-size="36" font-weight="700">XX<tspan font-size="20" dx="4">人</tspan></text>
+    <text x="1128" y="566" font-size="18" fill-opacity=".8">覆盖人数</text>
+    <text x="1292" y="534" font-size="36" font-weight="700">XX<tspan font-size="20" dx="4">次</tspan></text>
+    <text x="1292" y="566" font-size="18" fill-opacity=".8">累计使用</text>
+  </g>
+
+  <!-- ===== 关键做法 ===== -->
+  <g transform="translate(120 616)">
+    <rect width="4" height="24" rx="2" fill="#00B8B8"/>
+    <text x="16" y="20" font-size="22" font-weight="700" fill="#0A0E19">关键做法</text>
+  </g>
+  <g font-size="21" fill="#0A0E19">
+    <g transform="translate(120 656)">
+      <rect width="437" height="132" rx="18" fill="#F3F5F6"/>
+      <circle cx="48" cy="48" r="20" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/>
+      <text x="48" y="55" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">1</text>
+      <text x="82" y="55" font-weight="700">做法标题</text>
+      <text x="82" y="92" font-size="18" fill="#6C6E75">具体说明占位</text>
+    </g>
+    <g transform="translate(581 656)">
+      <rect width="437" height="132" rx="18" fill="#F3F5F6"/>
+      <circle cx="48" cy="48" r="20" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/>
+      <text x="48" y="55" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">2</text>
+      <text x="82" y="55" font-weight="700">做法标题</text>
+      <text x="82" y="92" font-size="18" fill="#6C6E75">具体说明占位</text>
+    </g>
+    <g transform="translate(1042 656)">
+      <rect width="438" height="132" rx="18" fill="#F3F5F6"/>
+      <circle cx="48" cy="48" r="20" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/>
+      <text x="48" y="55" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">3</text>
+      <text x="82" y="55" font-weight="700">做法标题</text>
+      <text x="82" y="92" font-size="18" fill="#6C6E75">具体说明占位</text>
+    </g>
+  </g>
+
+  <!-- 页脚 -->
+  <line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/>
+  <text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text>
+  <text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">08</text>
+<rect x="1312" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1330" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">S</text><rect x="1356" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1374" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">T</text><rect x="1400" y="72" width="36" height="36" rx="8" fill="url(#s3-core)"/><text x="1418" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text><rect x="1444" y="72" width="36" height="36" rx="8" fill="url(#s3-core)"/><text x="1462" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+</svg>
+<div class="note"><b>本页回答</b>：流程改了什么，省下多少；<br><b>适用</b>：可拆成明确步骤的提效项目；<br><b>讲法</b>：先对比两条流程的步骤数，再指出 AI 工具替代的环节，最后报右侧成果数字；<br><b>时长</b>：60 秒。</div>
+</section>
+<section class="slide" data-i="9">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p9-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p9-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p9-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p9-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p9-hero)"/><rect x="120" y="70" width="166" height="40" rx="6" fill="#E5F8F8"/><text x="203.0" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">09 项目 03</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">项目名称<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明核心痛点</tspan></text><rect x="1312" y="72" width="36" height="36" rx="8" fill="url(#p9-core)"/><text x="1330" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text><rect x="1356" y="72" width="36" height="36" rx="8" fill="url(#p9-core)"/><text x="1374" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text><rect x="1400" y="72" width="36" height="36" rx="8" fill="#F3F5F6"/><text x="1418" y="97" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="middle">A</text><rect x="1444" y="72" width="36" height="36" rx="8" fill="#F3F5F6"/><text x="1462" y="97" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="middle">R</text><rect x="120" y="226" width="820" height="376" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="152" y="268" font-size="22" font-weight="700" fill="#0A0E19">月度设计需求量与产能</text><rect x="604" y="255" width="14" height="14" rx="3" fill="#DDDFE2"/><text x="624" y="268" font-size="16" fill="#6C6E75">已承接</text><rect x="690" y="255" width="14" height="14" rx="3" fill="#F7415F"/><text x="710" y="268" font-size="16" fill="#6C6E75">积压</text><line x1="762" y1="262" x2="786" y2="262" stroke="#00B8B8" stroke-width="3" stroke-linecap="round"/><text x="794" y="268" font-size="16" fill="#6C6E75">产能上限</text><rect x="168" y="456.0" width="64" height="104.0" rx="6" fill="#DDDFE2"/><text x="200" y="588" font-size="16" fill="#A9ABAE" text-anchor="middle">M1</text><rect x="298" y="443.0" width="64" height="117.0" rx="6" fill="#DDDFE2"/><rect x="298" y="433.2" width="64" height="7.800000000000001" rx="6" fill="#F7415F" fill-opacity="0.56"/><text x="330" y="588" font-size="16" fill="#A9ABAE" text-anchor="middle">M2</text><rect x="428" y="443.0" width="64" height="117.0" rx="6" fill="#DDDFE2"/><rect x="428" y="409.8" width="64" height="31.200000000000003" rx="6" fill="#F7415F" fill-opacity="0.67"/><text x="460" y="588" font-size="16" fill="#A9ABAE" text-anchor="middle">M3</text><rect x="558" y="443.0" width="64" height="117.0" rx="6" fill="#DDDFE2"/><rect x="558" y="386.4" width="64" height="54.6" rx="6" fill="#F7415F" fill-opacity="0.78"/><text x="590" y="588" font-size="16" fill="#A9ABAE" text-anchor="middle">M4</text><rect x="688" y="443.0" width="64" height="117.0" rx="6" fill="#DDDFE2"/><rect x="688" y="365.6" width="64" height="75.4" rx="6" fill="#F7415F" fill-opacity="0.89"/><text x="720" y="588" font-size="16" fill="#A9ABAE" text-anchor="middle">M5</text><rect x="818" y="443.0" width="64" height="117.0" rx="6" fill="#DDDFE2"/><rect x="818" y="337.0" width="64" height="104.0" rx="6" fill="#F7415F" fill-opacity="1.00"/><text x="850" y="588" font-size="16" fill="#A9ABAE" text-anchor="middle">M6</text><line x1="160" y1="443.0" x2="900" y2="443.0" stroke="#00B8B8" stroke-width="3" stroke-linecap="round"/><text x="850" y="325.0" font-size="18" font-weight="700" fill="#F7415F" text-anchor="middle">缺口 XX 个</text><rect x="972" y="226" width="508" height="190" rx="18" fill="#FEEFF2"/><text x="1004" y="272" font-size="20" fill="#6C6E75">每月积压需求</text><text x="998" y="380" font-size="96" font-weight="700" fill="#F7415F" letter-spacing="-2">XX<tspan font-size="36" dx="6">个</tspan></text><rect x="972" y="432" width="508" height="80" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1012" cy="472" r="18" fill="#FEEFF2"/><text x="1012" y="479" font-size="18" font-weight="700" fill="#F7415F" text-anchor="middle">1</text><text x="1044" y="480" font-size="22" font-weight="700" fill="#0A0E19">痛点标题</text><text x="1452" y="480" font-size="20" font-weight="700" fill="#F7415F" text-anchor="end">平均等待 XX 天</text><rect x="972" y="522" width="508" height="80" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1012" cy="562" r="18" fill="#FEEFF2"/><text x="1012" y="569" font-size="18" font-weight="700" fill="#F7415F" text-anchor="middle">2</text><text x="1044" y="570" font-size="22" font-weight="700" fill="#0A0E19">痛点标题</text><text x="1452" y="570" font-size="20" font-weight="700" fill="#F7415F" text-anchor="end">放弃率 XX%</text><rect x="120" y="636" width="1360" height="150" rx="18" fill="#E5F8F8" stroke="#CFEDED" stroke-width="1.5"/><rect x="152" y="683" width="56" height="56" rx="12" fill="url(#p9-core)"/><text x="180" y="723" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text><text x="232" y="696" font-size="20" fill="#6C6E75" letter-spacing="2">任务目标</text><text x="232" y="744" font-size="32" font-weight="700" fill="#0A0E19"><tspan fill="#0A0E19">每月多承接 </tspan><tspan fill="#009C9C">XX 个</tspan><tspan fill="#0A0E19"> 需求，积压降到 </tspan><tspan fill="#009C9C">XX 个</tspan><tspan fill="#0A0E19"> 以下</tspan></text><rect x="1313" y="689" width="135" height="44" rx="22" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><text x="1380.5" y="718" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle">时限 X 周</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">09</text>
+</svg>
+<div class="note"><b>本页回答</b>：需求与产能的差距有多大；<br><b>适用</b>：需求量持续增长、人力无法同比增加的场景；<br><b>讲法</b>：先讲红色积压逐月变大，再报右侧每月积压数，最后读出任务目标；<br><b>时长</b>：45 秒。</div>
+</section>
+<section class="slide" data-i="10">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p10-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p10-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p10-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p10-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p10-hero)"/><rect x="120" y="70" width="166" height="40" rx="6" fill="#E5F8F8"/><text x="203.0" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">10 项目 03</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">方案与成果<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明交付的工具</tspan></text><rect x="1312" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1330" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">S</text><rect x="1356" y="72" width="36" height="36" rx="8" fill="#E5F8F8"/><text x="1374" y="97" font-size="18" font-weight="700" fill="#009C9C" text-anchor="middle">T</text><rect x="1400" y="72" width="36" height="36" rx="8" fill="url(#p10-core)"/><text x="1418" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text><rect x="1444" y="72" width="36" height="36" rx="8" fill="url(#p10-core)"/><text x="1462" y="97" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text><rect x="120" y="226" width="880" height="560" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><path d="M138 226 H982 A18 18 0 0 1 1000 244 V274 H120 V244 A18 18 0 0 1 138 226 Z" fill="#F3F5F6"/><circle cx="148" cy="250" r="6" fill="#DDDFE2"/><circle cx="168" cy="250" r="6" fill="#DDDFE2"/><circle cx="188" cy="250" r="6" fill="#DDDFE2"/><rect x="220" y="238" width="400" height="24" rx="12" fill="#FFFFFF"/><rect x="136" y="290" width="160" height="480" rx="10" fill="#F7F8F9"/><rect x="156" y="318" width="100" height="12" rx="6" fill="#DDDFE2"/><rect x="156" y="358" width="76" height="12" rx="6" fill="#DDDFE2"/><rect x="156" y="398" width="100" height="12" rx="6" fill="#DDDFE2"/><rect x="156" y="438" width="76" height="12" rx="6" fill="#DDDFE2"/><rect x="156" y="478" width="100" height="12" rx="6" fill="#DDDFE2"/><rect x="156" y="518" width="76" height="12" rx="6" fill="#DDDFE2"/><rect x="316" y="290" width="668" height="64" rx="10" fill="#F7F8F9"/><rect x="316" y="370" width="212" height="180" rx="10" fill="#F7F8F9"/><rect x="544" y="370" width="212" height="180" rx="10" fill="#F7F8F9"/><rect x="772" y="370" width="212" height="180" rx="10" fill="#F7F8F9"/><rect x="316" y="566" width="668" height="204" rx="10" fill="#F7F8F9"/><text x="650" y="676" font-size="26" fill="#A9ABAE" text-anchor="middle">产品截图</text><circle cx="226" cy="330" r="28" fill="#00B8B8" fill-opacity=".2"/><circle cx="226" cy="330" r="18" fill="url(#p10-core)"/><text x="226" y="336" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text><circle cx="650" cy="460" r="28" fill="#00B8B8" fill-opacity=".2"/><circle cx="650" cy="460" r="18" fill="url(#p10-core)"/><text x="650" y="466" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><circle cx="900" cy="640" r="28" fill="#00B8B8" fill-opacity=".2"/><circle cx="900" cy="640" r="18" fill="url(#p10-core)"/><text x="900" y="646" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text><rect x="1032" y="226" width="448" height="200" rx="18" fill="url(#p10-core)"/><rect x="1032" y="226" width="448" height="200" rx="18" fill="url(#p10-dots)"/><text x="1064" y="270" font-size="18" fill="#FFFFFF" fill-opacity=".85" letter-spacing="2">项目成果</text><text x="1058" y="370" font-size="96" font-weight="700" fill="#FFFFFF" letter-spacing="-2">XX<tspan font-size="48" dx="4">%</tspan></text><text x="1064" y="406" font-size="20" fill="#FFFFFF">XX 指标提升</text><rect x="1032" y="446" width="448" height="100" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1072" cy="496" r="18" fill="url(#p10-core)"/><text x="1072" y="502" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text><text x="1106" y="490" font-size="22" font-weight="700" fill="#0A0E19">功能名称</text><text x="1106" y="522" font-size="18" fill="#6C6E75">对应痛点：XX</text><rect x="1032" y="560" width="448" height="100" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1072" cy="610" r="18" fill="url(#p10-core)"/><text x="1072" y="616" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><text x="1106" y="604" font-size="22" font-weight="700" fill="#0A0E19">功能名称</text><text x="1106" y="636" font-size="18" fill="#6C6E75">对应痛点：XX</text><rect x="1032" y="674" width="448" height="100" rx="14" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="1072" cy="724" r="18" fill="url(#p10-core)"/><text x="1072" y="730" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text><text x="1106" y="718" font-size="22" font-weight="700" fill="#0A0E19">功能名称</text><text x="1106" y="750" font-size="18" fill="#6C6E75">对应痛点：XX</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">10</text>
+</svg>
+<div class="note"><b>本页回答</b>：做出来的工具是什么样；<br><b>适用</b>：有可演示界面的工具类项目；<br><b>讲法</b>：按编号顺序讲三个功能，每个功能对应前一页的一个痛点；<br><b>素材</b>：截图须使用真实上线界面；<br><b>时长</b>：60 秒。</div>
+</section>
+<section class="slide" data-i="11">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p11-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p11-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p11-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p11-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p11-hero)"/><rect x="120" y="70" width="169" height="40" rx="6" fill="#E5F8F8"/><text x="204.5" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">11 自我评估</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">自我评估<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话概括当前能力状态</tspan></text><rect x="120" y="226" width="560" height="560" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="152" y="268" font-size="18" font-weight="700" fill="#A9ABAE" letter-spacing="3">能力自评</text><polygon points="400.0,464.0 431.2,482.0 431.2,518.0 400.0,536.0 368.8,518.0 368.8,482.0" fill="none" stroke="#E6E7E8" stroke-width="1.5"/><polygon points="400.0,428.0 462.4,464.0 462.4,536.0 400.0,572.0 337.6,536.0 337.6,464.0" fill="none" stroke="#E6E7E8" stroke-width="1.5"/><polygon points="400.0,392.0 493.5,446.0 493.5,554.0 400.0,608.0 306.5,554.0 306.5,446.0" fill="none" stroke="#E6E7E8" stroke-width="1.5"/><polygon points="400.0,356.0 524.7,428.0 524.7,572.0 400.0,644.0 275.3,572.0 275.3,428.0" fill="none" stroke="#E6E7E8" stroke-width="1.5"/><polygon points="400.0,320.0 555.9,410.0 555.9,590.0 400.0,680.0 244.1,590.0 244.1,410.0" fill="none" stroke="#E6E7E8" stroke-width="1.5"/><line x1="400" y1="500" x2="400.0" y2="320.0" stroke="#E6E7E8" stroke-width="1.5"/><line x1="400" y1="500" x2="555.9" y2="410.0" stroke="#E6E7E8" stroke-width="1.5"/><line x1="400" y1="500" x2="555.9" y2="590.0" stroke="#E6E7E8" stroke-width="1.5"/><line x1="400" y1="500" x2="400.0" y2="680.0" stroke="#E6E7E8" stroke-width="1.5"/><line x1="400" y1="500" x2="244.1" y2="590.0" stroke="#E6E7E8" stroke-width="1.5"/><line x1="400" y1="500" x2="244.1" y2="410.0" stroke="#E6E7E8" stroke-width="1.5"/><polygon points="400.0,334.4 534.1,422.6 530.9,575.6 400.0,644.0 265.9,577.4 275.3,428.0" fill="none" stroke="#A9ABAE" stroke-width="2" stroke-dasharray="6 6"/><polygon points="400.0,341.6 521.6,429.8 499.8,557.6 400.0,575.6 284.6,566.6 325.2,456.8" fill="#00B8B8" fill-opacity=".16" stroke="#00B8B8" stroke-width="3" stroke-linejoin="round"/><circle cx="400.0" cy="341.6" r="6" fill="#FFFFFF" stroke="#00B8B8" stroke-width="3"/><circle cx="521.6" cy="429.8" r="6" fill="#FFFFFF" stroke="#00B8B8" stroke-width="3"/><circle cx="499.8" cy="557.6" r="6" fill="#FFFFFF" stroke="#00B8B8" stroke-width="3"/><circle cx="400.0" cy="575.6" r="6" fill="#FFFFFF" stroke="#FF9728" stroke-width="3"/><circle cx="284.6" cy="566.6" r="6" fill="#FFFFFF" stroke="#00B8B8" stroke-width="3"/><circle cx="325.2" cy="456.8" r="6" fill="#FFFFFF" stroke="#FF9728" stroke-width="3"/><text x="400.0" y="284.0" font-size="19" font-weight="700" fill="#0A0E19" text-anchor="middle">设计能力</text><text x="581.9" y="402.0" font-size="19" font-weight="700" fill="#0A0E19" text-anchor="start">工程能力</text><text x="581.9" y="612.0" font-size="19" font-weight="700" fill="#0A0E19" text-anchor="start">运营理解</text><text x="400.0" y="732.0" font-size="19" font-weight="700" fill="#FF9728" text-anchor="middle">业务洞察</text><text x="218.1" y="612.0" font-size="19" font-weight="700" fill="#0A0E19" text-anchor="end">团队协作</text><text x="218.1" y="402.0" font-size="19" font-weight="700" fill="#FF9728" text-anchor="end">项目管理</text><rect x="152" y="752" width="22" height="10" rx="3" fill="#00B8B8" fill-opacity=".3" stroke="#00B8B8" stroke-width="2"/><text x="184" y="762" font-size="16" fill="#6C6E75">当前</text><line x1="236" y1="757" x2="262" y2="757" stroke="#A9ABAE" stroke-width="2" stroke-dasharray="5 4"/><text x="272" y="762" font-size="16" fill="#6C6E75">岗位期望</text><circle cx="364" cy="757" r="5" fill="#FFFFFF" stroke="#FF9728" stroke-width="3"/><text x="376" y="762" font-size="16" fill="#6C6E75">待提升</text><rect x="720" y="226" width="760" height="300" rx="18" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><rect x="752" y="250" width="68" height="34" rx="17" fill="#00B8B8"/><text x="786.0" y="273" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">优势</text><circle cx="772" cy="334" r="16" fill="#E5F8F8"/><path d="M765 334 L770 339 L779 329" fill="none" stroke="#009C9C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="802" y="330" font-size="23" font-weight="700" fill="#0A0E19">优势 1 标题</text><text x="802" y="358" font-size="17" fill="#6C6E75">一句话写明具体表现</text><rect x="1346" y="318" width="102" height="30" rx="15" fill="#E5F8F8"/><text x="1397.0" y="338" font-size="16" font-weight="700" fill="#009C9C" text-anchor="middle">见项目 01</text><line x1="752" y1="370" x2="1448" y2="370" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="772" cy="408" r="16" fill="#E5F8F8"/><path d="M765 408 L770 413 L779 403" fill="none" stroke="#009C9C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="802" y="404" font-size="23" font-weight="700" fill="#0A0E19">优势 2 标题</text><text x="802" y="432" font-size="17" fill="#6C6E75">一句话写明具体表现</text><rect x="1346" y="392" width="102" height="30" rx="15" fill="#E5F8F8"/><text x="1397.0" y="412" font-size="16" font-weight="700" fill="#009C9C" text-anchor="middle">见项目 02</text><line x1="752" y1="444" x2="1448" y2="444" stroke="#E6E7E8" stroke-width="1.5"/><circle cx="772" cy="482" r="16" fill="#E5F8F8"/><path d="M765 482 L770 487 L779 477" fill="none" stroke="#009C9C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="802" y="478" font-size="23" font-weight="700" fill="#0A0E19">优势 3 标题</text><text x="802" y="506" font-size="17" fill="#6C6E75">一句话写明具体表现</text><rect x="1346" y="466" width="102" height="30" rx="15" fill="#E5F8F8"/><text x="1397.0" y="486" font-size="16" font-weight="700" fill="#009C9C" text-anchor="middle">见项目 03</text><rect x="720" y="546" width="760" height="240" rx="18" fill="#FFF6EC" stroke="#FFE2C2" stroke-width="1.5"/><rect x="752" y="570" width="122" height="34" rx="17" fill="#FF9728"/><text x="813.0" y="593" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">不足与改进</text><circle cx="772" cy="636" r="16" fill="#FFFFFF"/><text x="772" y="643" font-size="18" font-weight="700" fill="#FF9728" text-anchor="middle">1</text><text x="802" y="642" font-size="23" font-weight="700" fill="#0A0E19">业务洞察<tspan dx="12" font-size="18" font-weight="400" fill="#6C6E75">对公司全球产品线与核心能力了解不足</tspan></text><text x="802" y="670" font-size="17" fill="#6C6E75">改进措施：梳理公司全球产品线与核心能力，反推 AI 结合的机会点；</text><text x="802" y="694" font-size="17" fill="#6C6E75">主动对接可与本组协同的产品与业务，用 AI 推动创新项目落地。</text><rect x="1330" y="622" width="118" height="30" rx="15" fill="#FFFFFF"/><text x="1389.0" y="642" font-size="16" font-weight="700" fill="#FF9728" text-anchor="middle">MM 月前完成</text><line x1="752" y1="706" x2="1448" y2="706" stroke="#FFE2C2" stroke-width="1.5"/><circle cx="772" cy="738" r="16" fill="#FFFFFF"/><text x="772" y="745" font-size="18" font-weight="700" fill="#FF9728" text-anchor="middle">2</text><text x="802" y="734" font-size="23" font-weight="700" fill="#0A0E19">项目管理<tspan dx="12" font-size="18" font-weight="400" fill="#6C6E75">一句话写明具体不足</tspan></text><text x="802" y="762" font-size="17" fill="#6C6E75">改进措施：XX</text><rect x="1330" y="720" width="118" height="30" rx="15" fill="#FFFFFF"/><text x="1389.0" y="740" font-size="16" font-weight="700" fill="#FF9728" text-anchor="middle">MM 月前完成</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">11</text>
+</svg>
+<div class="note"><b>本页回答</b>：对自身能力的判断是否客观；<br><b>讲法</b>：先讲雷达图中当前与岗位期望的差距；优势逐条对应前面项目中的证据；不足逐条说明改进措施与完成时间；<br><b>口径</b>：自评分值建议先与直属上级对齐；<br><b>时长</b>：60 秒。</div>
+</section>
+<section class="slide" data-i="12">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p12-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p12-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p12-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p12-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p12-hero)"/><rect x="120" y="70" width="169" height="40" rx="6" fill="#E5F8F8"/><text x="204.5" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">12 未来规划</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">下一阶段规划<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明 2027 年的工作重点</tspan></text><text x="482.5" y="250" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle">2027 Q1</text><text x="767.5" y="250" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle">2027 Q2</text><line x1="625" y1="230" x2="625" y2="730" stroke="#DDDFE2" stroke-width="1.5" stroke-dasharray="4 6"/><text x="1052.5" y="250" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle">2027 Q3</text><line x1="910" y1="230" x2="910" y2="730" stroke="#DDDFE2" stroke-width="1.5" stroke-dasharray="4 6"/><text x="1337.5" y="250" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle">2027 Q4</text><line x1="1195" y1="230" x2="1195" y2="730" stroke="#DDDFE2" stroke-width="1.5" stroke-dasharray="4 6"/><rect x="120" y="270" width="200" height="140" rx="14" fill="#F3F5F6"/><circle cx="152" cy="312" r="16" fill="#FFFFFF"/><text x="152" y="318" font-size="17" font-weight="700" fill="#009C9C" text-anchor="middle">1</text><text x="144" y="364" font-size="24" font-weight="700" fill="#0A0E19">方向 1</text><text x="144" y="392" font-size="16" fill="#6C6E75">一句话说明方向</text><line x1="340" y1="410" x2="1480" y2="410" stroke="#E6E7E8" stroke-width="1.5"/><rect x="348" y="314" width="554" height="52" rx="12" fill="url(#p12-core)"/><text x="370" y="347" font-size="20" font-weight="700" fill="#FFFFFF">事项名称</text><path d="M876 329 L887 340 L876 351 L865 340 Z" fill="#FFFFFF"/><rect x="918" y="314" width="554" height="52" rx="12" fill="#E5F8F8" stroke="#CFEDED" stroke-width="1.5"/><text x="940" y="347" font-size="20" font-weight="700" fill="#009C9C">事项名称</text><rect x="120" y="430" width="200" height="140" rx="14" fill="#F3F5F6"/><circle cx="152" cy="472" r="16" fill="#FFFFFF"/><text x="152" y="478" font-size="17" font-weight="700" fill="#009C9C" text-anchor="middle">2</text><text x="144" y="524" font-size="24" font-weight="700" fill="#0A0E19">方向 2</text><text x="144" y="552" font-size="16" fill="#6C6E75">一句话说明方向</text><line x1="340" y1="570" x2="1480" y2="570" stroke="#E6E7E8" stroke-width="1.5"/><rect x="490.5" y="474" width="696.5" height="52" rx="12" fill="url(#p12-core)"/><text x="512.5" y="507" font-size="20" font-weight="700" fill="#FFFFFF">事项名称</text><path d="M1161.0 489 L1172.0 500 L1161.0 511 L1150.0 500 Z" fill="#FFFFFF"/><rect x="120" y="590" width="200" height="140" rx="14" fill="#F3F5F6"/><circle cx="152" cy="632" r="16" fill="#FFFFFF"/><text x="152" y="638" font-size="17" font-weight="700" fill="#009C9C" text-anchor="middle">3</text><text x="144" y="684" font-size="24" font-weight="700" fill="#0A0E19">方向 3</text><text x="144" y="712" font-size="16" fill="#6C6E75">一句话说明方向</text><line x1="340" y1="730" x2="1480" y2="730" stroke="#E6E7E8" stroke-width="1.5"/><rect x="633" y="634" width="411.5" height="52" rx="12" fill="#E5F8F8" stroke="#CFEDED" stroke-width="1.5"/><text x="655" y="667" font-size="20" font-weight="700" fill="#009C9C">事项名称</text><rect x="1060.5" y="634" width="411.5" height="52" rx="12" fill="url(#p12-core)"/><text x="1082.5" y="667" font-size="20" font-weight="700" fill="#FFFFFF">事项名称</text><path d="M1446.0 649 L1457.0 660 L1446.0 671 L1435.0 660 Z" fill="#FFFFFF"/><rect x="1040" y="752" width="28" height="14" rx="4" fill="url(#p12-core)"/><text x="1078" y="765" font-size="16" fill="#6C6E75">重点事项</text><rect x="1176" y="752" width="28" height="14" rx="4" fill="#E5F8F8" stroke="#CFEDED"/><text x="1214" y="765" font-size="16" fill="#6C6E75">常规事项</text><path d="M1330 750 L1339 759 L1330 768 L1321 759 Z" fill="#00B8B8"/><text x="1348" y="765" font-size="16" fill="#6C6E75">里程碑节点</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">12</text>
+</svg>
+<div class="note"><b>本页回答</b>：下一阶段做什么、什么时候完成；<br><b>讲法</b>：按方向逐行讲，每个方向只讲重点事项与里程碑节点；<br><b>口径</b>：时间节点须与团队年度规划一致；<br><b>时长</b>：60 秒。</div>
+</section>
+<section class="slide" data-i="13">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p13-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p13-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p13-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p13-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p13-hero)"/><rect x="120" y="70" width="169" height="40" rx="6" fill="#E5F8F8"/><text x="204.5" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">13 未来规划</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">业务展望<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">一句话写明长期方向</tspan></text><rect x="120" y="560" width="330" height="200" rx="18" fill="#E5F8F8"/><text x="148" y="610" font-size="34" font-weight="700" fill="#009C9C">L1</text><text x="148" y="654" font-size="26" font-weight="700" fill="#0A0E19">个人提效</text><text x="148" y="690" font-size="18" fill="#6C6E75">个人使用 AI 工具</text><text x="148" y="716" font-size="18" fill="#6C6E75">完成日常工作</text><rect x="348" y="584" width="74" height="30" rx="15" fill="#FFFFFF"/><text x="385.0" y="604" font-size="16" font-weight="700" fill="#009C9C" text-anchor="middle">已完成</text><rect x="463" y="480" width="330" height="280" rx="18" fill="url(#p13-core)"/><text x="491" y="530" font-size="34" font-weight="700" fill="#FFFFFF">L2</text><text x="491" y="574" font-size="26" font-weight="700" fill="#FFFFFF">团队工具化</text><text x="491" y="610" font-size="18" fill="#FFFFFF" fill-opacity=".9">可复用工具覆盖</text><text x="491" y="636" font-size="18" fill="#FFFFFF" fill-opacity=".9">设计与运营团队</text><rect x="657" y="504" width="108" height="32" rx="16" fill="#FFFFFF" fill-opacity=".22"/><text x="711" y="526" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">当前阶段</text><rect x="806" y="400" width="330" height="360" rx="18" fill="#FFFFFF" stroke="#00B8B8" stroke-width="2" stroke-dasharray="8 7"/><text x="834" y="450" font-size="34" font-weight="700" fill="#009C9C">L3</text><text x="834" y="494" font-size="26" font-weight="700" fill="#0A0E19">流程自动化</text><text x="834" y="530" font-size="18" fill="#6C6E75">跨团队流程由 AI</text><text x="834" y="556" font-size="18" fill="#6C6E75">工具串联完成</text><rect x="1004" y="424" width="104" height="30" rx="15" fill="#00B8B8"/><text x="1056.0" y="444" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2027 目标</text><rect x="1149" y="320" width="330" height="440" rx="18" fill="#FFFFFF" stroke="#CFEDED" stroke-width="2" stroke-dasharray="8 7"/><text x="1177" y="370" font-size="34" font-weight="700" fill="#A9ABAE">L4</text><text x="1177" y="414" font-size="26" font-weight="700" fill="#0A0E19">业务增长</text><text x="1177" y="450" font-size="18" fill="#6C6E75">AI 能力直接支撑</text><text x="1177" y="476" font-size="18" fill="#6C6E75">业务指标增长</text><rect x="1361" y="344" width="90" height="30" rx="15" fill="#F3F5F6"/><text x="1406.0" y="364" font-size="16" font-weight="700" fill="#A9ABAE" text-anchor="middle">长期方向</text><line x1="120" y1="760" x2="1480" y2="760" stroke="#DDDFE2" stroke-width="1.5"/><rect x="120" y="230" width="560" height="140" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="152" y="272" font-size="18" font-weight="700" fill="#A9ABAE" letter-spacing="3">当前进展</text><text x="152" y="322" font-size="30" font-weight="700" fill="#0A0E19">已覆盖<tspan fill="#00B8B8" dx="8">XX 人</tspan><tspan dx="20">上线</tspan><tspan fill="#00B8B8" dx="8">XX 个工具</tspan></text><text x="152" y="352" font-size="18" fill="#6C6E75">数据截至 2026.12</text><defs><linearGradient id="p13-arrg" gradientUnits="userSpaceOnUse" x1="520" y1="0" x2="872" y2="0"><stop offset="0" stop-color="#00B8B8" stop-opacity=".2"/><stop offset="1" stop-color="#00B8B8"/></linearGradient><marker id="p13-arr" viewBox="0 0 12 12" refX="6" refY="6" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1.5 L11 6 L1 10.5 Q3.5 6 1 1.5 Z" fill="#00B8B8"/></marker></defs><circle cx="520" cy="464" r="9" fill="#00B8B8" fill-opacity=".15"/><circle cx="520" cy="464" r="4.5" fill="#00B8B8" fill-opacity=".5"/><path d="M520 464 C620 410 760 380 864 387" fill="none" stroke="url(#p13-arrg)" stroke-width="3.5" stroke-linecap="round" marker-end="url(#p13-arr)"/><rect x="645" y="386" width="92" height="32" rx="16" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/><text x="691" y="407" font-size="16" font-weight="700" fill="#009C9C" text-anchor="middle">下一阶段</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">13</text>
+</svg>
+<div class="note"><b>本页回答</b>：这项工作长期能做到什么程度；<br><b>讲法</b>：先讲当前所处阶段与已有成果，再讲 2027 年要到达的阶段，最后一句讲长期方向；<br><b>口径</b>：阶段划分须能对应可观测的指标，例如使用人数、自动化流程数；<br><b>时长</b>：45 秒。</div>
+</section>
+<section class="slide" data-i="14">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="p14-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5F8F8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="p14-core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1CCACA"/><stop offset="1" stop-color="#009C9C"/></linearGradient>
+<linearGradient id="p14-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B8B8" stop-opacity=".26"/><stop offset="1" stop-color="#00B8B8" stop-opacity="0"/></linearGradient>
+<pattern id="p14-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".18"/></pattern>
+</defs><rect width="1600" height="300" fill="url(#p14-hero)"/><rect x="120" y="70" width="169" height="40" rx="6" fill="#E5F8F8"/><text x="204.5" y="97" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">14 未来规划</text><text x="118" y="182" font-size="48" font-weight="700" fill="#0A0E19">2027 年目标与所需支持<tspan dx="24" font-size="24" font-weight="400" fill="#6C6E75">目标值为建议值</tspan></text><rect x="120" y="226" width="437" height="320" rx="18" fill="#E5F8F8"/><text x="152" y="274" font-size="18" font-weight="700" fill="#009C9C" letter-spacing="1">目标 1</text><text x="152" y="318" font-size="28" font-weight="700" fill="#0A0E19">目标名称</text><text x="152" y="376" font-size="18" fill="#A9ABAE">现状</text><text x="152" y="412" font-size="30" font-weight="700" fill="#6C6E75">XX</text><path d="M232 402 H270 M261 393 L270 402 L261 411" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="296" y="376" font-size="18" fill="#009C9C">目标</text><text x="290" y="436" font-size="72" font-weight="700" fill="#00B8B8" letter-spacing="-2">XX<tspan font-size="30" dx="4">%</tspan></text><line x1="152" y1="474" x2="525" y2="474" stroke="#CFEDED" stroke-width="1.5"/><text x="152" y="512" font-size="18" fill="#6C6E75">计算方式：XX ÷ XX</text><rect x="581" y="226" width="437" height="320" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="613" y="274" font-size="18" font-weight="700" fill="#009C9C" letter-spacing="1">目标 2</text><text x="613" y="318" font-size="28" font-weight="700" fill="#0A0E19">目标名称</text><text x="613" y="376" font-size="18" fill="#A9ABAE">现状</text><text x="613" y="412" font-size="30" font-weight="700" fill="#6C6E75">XX</text><path d="M693 402 H731 M722 393 L731 402 L722 411" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="757" y="376" font-size="18" fill="#009C9C">目标</text><text x="751" y="436" font-size="72" font-weight="700" fill="#00B8B8" letter-spacing="-2">XX<tspan font-size="30" dx="4">%</tspan></text><line x1="613" y1="474" x2="986" y2="474" stroke="#E6E7E8" stroke-width="1.5"/><text x="613" y="512" font-size="18" fill="#6C6E75">计算方式：XX ÷ XX</text><rect x="1042" y="226" width="437" height="320" rx="18" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/><text x="1074" y="274" font-size="18" font-weight="700" fill="#009C9C" letter-spacing="1">目标 3</text><text x="1074" y="318" font-size="28" font-weight="700" fill="#0A0E19">目标名称</text><text x="1074" y="376" font-size="18" fill="#A9ABAE">现状</text><text x="1074" y="412" font-size="30" font-weight="700" fill="#6C6E75">XX</text><path d="M1154 402 H1192 M1183 393 L1192 402 L1183 411" fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="1218" y="376" font-size="18" fill="#009C9C">目标</text><text x="1212" y="436" font-size="72" font-weight="700" fill="#00B8B8" letter-spacing="-2">XX<tspan font-size="30" dx="4">%</tspan></text><line x1="1074" y1="474" x2="1447" y2="474" stroke="#E6E7E8" stroke-width="1.5"/><text x="1074" y="512" font-size="18" fill="#6C6E75">计算方式：XX ÷ XX</text><rect x="120" y="580" width="4" height="24" rx="2" fill="#00B8B8"/><text x="136" y="600" font-size="22" font-weight="700" fill="#0A0E19">所需支持</text><rect x="120" y="620" width="437" height="166" rx="18" fill="#F3F5F6"/><text x="152" y="670" font-size="18" font-weight="700" fill="#009C9C" letter-spacing="1">资源支持</text><text x="152" y="714" font-size="24" font-weight="700" fill="#0A0E19">支持事项占位</text><text x="152" y="752" font-size="18" fill="#6C6E75">对接方：XX 团队</text><rect x="439" y="648" width="86" height="30" rx="15" fill="#FFFFFF"/><text x="482.0" y="668" font-size="16" font-weight="700" fill="#009C9C" text-anchor="middle">MM 月前</text><rect x="581" y="620" width="437" height="166" rx="18" fill="#F3F5F6"/><text x="613" y="670" font-size="18" font-weight="700" fill="#009C9C" letter-spacing="1">协作支持</text><text x="613" y="714" font-size="24" font-weight="700" fill="#0A0E19">支持事项占位</text><text x="613" y="752" font-size="18" fill="#6C6E75">对接方：XX 团队</text><rect x="900" y="648" width="86" height="30" rx="15" fill="#FFFFFF"/><text x="943.0" y="668" font-size="16" font-weight="700" fill="#009C9C" text-anchor="middle">MM 月前</text><rect x="1042" y="620" width="437" height="166" rx="18" fill="#F3F5F6"/><text x="1074" y="670" font-size="18" font-weight="700" fill="#009C9C" letter-spacing="1">授权支持</text><text x="1074" y="714" font-size="24" font-weight="700" fill="#0A0E19">支持事项占位</text><text x="1074" y="752" font-size="18" fill="#6C6E75">对接方：XX 团队</text><rect x="1361" y="648" width="86" height="30" rx="15" fill="#FFFFFF"/><text x="1404.0" y="668" font-size="16" font-weight="700" fill="#009C9C" text-anchor="middle">MM 月前</text><line x1="120" y1="822" x2="1480" y2="822" stroke="#E6E7E8" stroke-width="1.5"/><text x="120" y="860" font-size="18" fill="#A9ABAE" letter-spacing="1">转正述职</text><text x="1480" y="860" font-size="18" font-weight="700" fill="#A9ABAE" text-anchor="end">14</text>
+</svg>
+<div class="note"><b>本页回答</b>：明年如何衡量，需要谁支持；<br><b>讲法</b>：三个目标逐个报现状与目标值，再说明所需支持事项与对接方；<br><b>口径</b>：目标值为建议值，须经直属上级确认后再写入；<br><b>时长</b>：60 秒。</div>
+</section>
+<section class="slide" data-i="15">
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="e0-hero" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E5F8F8"/>
+      <stop offset=".6" stop-color="#E5F8F8" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="e0-glow" cx="1290" cy="450" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5F8F8"/>
+      <stop offset="1" stop-color="#E5F8F8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="e0-core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1CCACA"/>
+      <stop offset="1" stop-color="#009C9C"/>
+    </linearGradient>
+    <linearGradient id="e0-out" x1="1330" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00B8B8"/>
+      <stop offset="1" stop-color="#00B8B8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="e0-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#CFEDED"/>
+    </pattern>
+  </defs>
+
+  <!-- 底 -->
+  <rect width="1600" height="900" fill="url(#e0-hero)"/>
+  <rect x="780" y="0" width="820" height="900" fill="url(#e0-dots)" opacity=".6"/>
+  <circle cx="1290" cy="450" r="420" fill="url(#e0-glow)"/>
+
+  <!-- ===== 左：标题 ===== -->
+  <rect x="120" y="262" width="132" height="40" rx="6" fill="#E5F8F8"/>
+  <text x="186" y="289" font-size="20" font-weight="700" fill="#009C9C" text-anchor="middle" letter-spacing="2">转正述职</text>
+
+  <text x="114" y="420" font-size="100" font-weight="700" fill="#0A0E19" letter-spacing="2">谢谢</text>
+  <text x="120" y="490" font-size="32" fill="#6C6E75">请各位评审指正</text>
+
+  <g transform="translate(120 590)" font-size="24">
+    <text y="0" font-weight="700" fill="#0A0E19">xxx</text>
+    <line x1="74" y1="-20" x2="74" y2="4" stroke="#DDDDDF" stroke-width="1.5"/>
+    <text x="96" y="0" fill="#6C6E75">产品运营部 设计师</text>
+    <line x1="324" y1="-20" x2="324" y2="4" stroke="#DDDDDF" stroke-width="1.5"/>
+    <text x="346" y="0" fill="#6C6E75">2026.12</text>
+  </g>
+
+  <!-- ===== 右主图：四条线汇成一条 ===== -->
+  <g fill="none" stroke="#00B8B8" stroke-width="2.5" stroke-linecap="round" class="flow">
+    <path d="M990,240 C1130,240 1140,450 1250,450"/>
+    <path d="M990,380 C1120,380 1150,450 1250,450"/>
+    <path d="M990,520 C1120,520 1150,450 1250,450"/>
+    <path d="M990,660 C1130,660 1140,450 1250,450"/>
+  </g>
+  <line x1="1330" y1="450" x2="1600" y2="450" stroke="url(#e0-out)" stroke-width="8" stroke-linecap="round" class="flow-main"/>
+
+  <g font-size="24" font-weight="700" fill="#0A0E19">
+    <g transform="translate(830 214)">
+      <rect width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="30" cy="26" r="6" fill="#00B8B8"/><text x="50" y="34">设计</text>
+    </g>
+    <g transform="translate(830 354)">
+      <rect width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="30" cy="26" r="6" fill="#00B8B8"/><text x="50" y="34">产品</text>
+    </g>
+    <g transform="translate(830 494)">
+      <rect width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="30" cy="26" r="6" fill="#00B8B8"/><text x="50" y="34">运营</text>
+    </g>
+    <g transform="translate(830 634)">
+      <rect width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E6E7E8" stroke-width="1.5"/>
+      <circle cx="30" cy="26" r="6" fill="#00B8B8"/><text x="50" y="34">算法</text>
+    </g>
+  </g>
+
+  <!-- 汇合点 -->
+  <circle class="halo h0" cx="1290" cy="450" r="62" fill="#00B8B8" fill-opacity=".12"/>
+  <circle cx="1290" cy="450" r="52" fill="#FFFFFF" stroke="#CFEDED" stroke-width="1.5"/>
+  <circle cx="1290" cy="450" r="42" fill="url(#e0-core)"/>
+  <text x="1290" y="460" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI</text>
+
+</svg>
+<div class="note"><b>本页目的</b>：结束汇报，进入评审提问；<br><b>讲法</b>：致谢后停留在本页回答问题；<br><b>时长</b>：5 秒。</div>
+</section>
+<div class="notepanel" id="np"></div>
+<div class="nav"><button class="txt" id="nt" aria-label="讲稿">讲稿</button><button id="prev" aria-label="上一页">‹</button><span id="pg"></span><button id="next" aria-label="下一页">›</button></div>
+<script>
+  const S = [...document.querySelectorAll('.slide')], pg = document.getElementById('pg'), np = document.getElementById('np');
+  let cur = Math.min(Math.max(parseInt(location.hash.slice(1)) - 1 || 0, 0), S.length - 1);
+  function go(n) {
+    cur = Math.min(Math.max(n, 0), S.length - 1);
+    S.forEach((s, i) => s.classList.toggle('on', i === cur));
+    pg.textContent = (cur + 1) + ' / ' + S.length;
+    const note = S[cur].querySelector('.note');
+    np.innerHTML = note ? note.innerHTML : '';
+    try { history.replaceState(null, '', '#' + (cur + 1)); } catch (e) {}
+  }
+  const toggleNotes = () => document.body.classList.toggle('notes');
+  document.getElementById('prev').onclick = () => go(cur - 1);
+  document.getElementById('next').onclick = () => go(cur + 1);
+  document.getElementById('nt').onclick = toggleNotes;
+  addEventListener('keydown', e => {
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); go(cur + 1); }
+    if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); go(cur - 1); }
+    if (e.key === 'Home') go(0);
+    if (e.key === 'End') go(S.length - 1);
+    if (e.key === 'n' || e.key === 'N') toggleNotes();
+    if (e.key === 'f') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  });
+  go(cur);
+</script>
+</body>
+</html>
